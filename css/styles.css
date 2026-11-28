@@ -599,3 +599,6 @@ body.lv-on .site-footer, body.lv-on .wa, body.lv-on .fbanner { display: none !im
 .lv-tile.host.talk { border-color: #5be37d; }
 .lv-banner { margin: 0 8px 8px; padding: .5rem .8rem; border-radius: 10px; background: #e9b44c; color: #2a0a0e; font-weight: 700; text-align: center; border: 0; font-size: .9rem; }
 .lv-snd { cursor: pointer; font-family: inherit; }
+
+/* speed: skip drawing and animating sections that are far off screen */
+.section, .site-footer { content-visibility: auto; contain-intrinsic-size: auto 520px; }

@@ -5,10 +5,19 @@
   const on = !!(S.url && S.anonKey);
   window.HADIBOO_SB_ON = on;
 
-  window.hadibooApi = (path, opts = {}) => fetch(S.url.replace(/\/$/, "") + "/rest/v1/" + path, {
+  const raw = (path, opts) => fetch(S.url.replace(/\/$/, "") + "/rest/v1/" + path, {
     ...opts,
     headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey, "Content-Type": "application/json", ...(opts.headers || {}) },
   });
+  // Reads are remembered for 30 seconds, so moving between pages feels instant and the database is asked less often.
+  window.hadibooApi = async (path, opts = {}) => {
+    if (opts.method && opts.method !== "GET") return raw(path, opts);
+    const key = "hb-c:" + path;
+    try { const c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 30000) return new Response(c.b, { status: 200, headers: { "Content-Type": "application/json" } }); } catch (_) {}
+    const r = await raw(path, opts);
+    if (r.ok) { try { const b = await r.clone().text(); if (b.length < 150000) sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), b })); } catch (_) {} }
+    return r;
+  };
 
   // Save an enquiry so it appears in the admin inbox (never blocks the visitor)
   window.hadibooLogEnquiry = (e) => {
