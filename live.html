@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live class — Hadiboo</title>
+<meta name="description" content="Join live classes with Hadassah-Esther: video, voice, chat and voice notes.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; media-src 'self' blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; form-action 'self'; frame-src 'none'; worker-src 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#7f000c">
+<meta property="og:title" content="Live class — Hadiboo"><meta property="og:description" content="Join live classes with Hadassah-Esther: video, voice, chat and voice notes."><meta property="og:image" content="assets/hadassah.jpg">
+<script src="js/theme.js?v=20261127"></script>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=20261127">
+</head>
+<body data-page="live">
+<main id="main">
+<section class="page-head" id="lv-head"><div class="container reveal"><span class="eyebrow">Live class</span><h1>Learn live with Hadassah-Esther.</h1>
+<p class="lead">Video, voice, chat and voice notes, right here on HADIBOO. No app to install and no Zoom account needed.</p></div></section>
+
+<section class="section" id="lv-lobby" style="padding-top:var(--s5)"><div class="container">
+<h2>Classes</h2>
+<div class="grid grid-3" id="lv-list" aria-busy="true"></div>
+<div class="empty" id="lv-empty" hidden><img src="assets/logo-mark.png" alt=""><h3>No class is on right now</h3><p>New classes appear here when they are scheduled. Have a class link or code? Enter it below.</p></div>
+<form class="card" id="lv-code" style="margin-top:var(--s5);display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center"><label for="lv-codein" style="flex:1 1 100%;font-weight:700">Have a class code?</label>
+<input class="field" id="lv-codein" maxlength="40" placeholder="Paste the class code" style="flex:1 1 220px" autocomplete="off"><button class="btn btn--primary" type="submit">Continue</button></form>
+</div></section>
+
+<section class="section" id="lv-join" hidden style="padding-top:var(--s5)"><div class="container" style="max-width:560px">
+<div class="card"><span class="eyebrow">Joining</span><h2 id="lv-title">Live class</h2><p id="lv-desc"></p>
+<label for="lv-name" style="font-weight:700">Your name</label><input class="field" id="lv-name" maxlength="40" autocomplete="name" placeholder="e.g. Ada">
+<p class="meta" id="lv-role" style="margin:var(--s3) 0"></p>
+<div class="btn-row"><button class="btn btn--primary" id="lv-go" type="button">Join class</button> <a class="btn btn--ghost" href="live.html">Back</a></div>
+<p class="meta" id="lv-msg" role="status" style="margin-top:var(--s3)"></p>
+<p class="meta">You join listening only. Switch on your mic or camera inside the class when you want to speak. Best on Chrome, Edge, Firefox or Safari.</p></div>
+</div></section>
+
+<section id="lv-room" hidden>
+<div class="lv-wrap">
+ <div class="lv-main">
+  <div class="lv-top"><strong id="lv-rtitle"></strong><span class="tag" id="lv-count"></span></div>
+  <div class="lv-tiles" id="lv-tiles"></div>
+  <div class="lv-bar" role="toolbar" aria-label="Class controls">
+   <button class="lv-b" id="b-mic" type="button" aria-pressed="false" title="Microphone"><span>🎤</span><small>Mic</small></button>
+   <button class="lv-b" id="b-cam" type="button" aria-pressed="false" title="Camera"><span>📷</span><small>Camera</small></button>
+   <button class="lv-b" id="b-share" type="button" aria-pressed="false" title="Share screen"><span>🖥️</span><small>Share</small></button>
+   <button class="lv-b" id="b-hand" type="button" aria-pressed="false" title="Raise hand"><span>✋</span><small>Hand</small></button>
+   <button class="lv-b" id="b-chat" type="button" title="Chat"><span>💬</span><small>Chat</small></button>
+   <button class="lv-b" id="b-mute" type="button" hidden title="Mute everyone"><span>🔇</span><small>Mute all</small></button>
+   <button class="lv-b lv-end" id="b-leave" type="button" title="Leave"><span>⏻</span><small>Leave</small></button>
+   <button class="lv-b lv-end" id="b-end" type="button" hidden title="End class for everyone"><span>⏹</span><small>End class</small></button>
+  </div>
+ </div>
+ <aside class="lv-chat" id="lv-chat" aria-label="Class chat">
+  <div class="lv-chat-h"><strong>Chat</strong><button class="lv-x" id="b-closechat" type="button" aria-label="Close chat">×</button></div>
+  <div class="lv-log" id="lv-log" aria-live="polite"></div>
+  <form class="lv-send" id="lv-send"><input class="field" id="lv-text" maxlength="500" placeholder="Type a message" autocomplete="off">
+   <button class="lv-vn" id="b-vn" type="button" aria-label="Record a voice note" title="Hold or tap to record a voice note">🎙️</button>
+   <button class="btn btn--primary btn--sm" type="submit">Send</button></form>
+  <p class="meta" id="lv-vnstat" style="padding:0 .8rem .6rem"></p>
+ </aside>
+</div>
+</section>
+</main>
+<script src="js/config.js?v=20261127"></script>
+<script src="js/supabase-config.js?v=20261127"></script>
+<script src="js/site-data.js?v=20261127"></script>
+<script src="js/layout.js?v=20261127"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/live.js?v=20261127"></script>
+</body>
+</html>

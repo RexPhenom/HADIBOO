@@ -109,7 +109,7 @@
   sb.auth.onAuthStateChange((ev) => { if (ev === "PASSWORD_RECOVERY") showSetPassword(); if (ev === "SIGNED_OUT" && session) { session = null; showLogin(); } });
 
   /* ---------- shell ---------- */
-  const TABS = [["dashboard", "Dashboard"], ["jobs", "Jobs"], ["enquiries", "Enquiries"], ["gallery", "Gallery"], ["awards", "Awards & certificates"], ["sponsors", "Sponsors"], ["courses", "Courses"], ["books", "Books"], ["reviews", "Reviews"], ["testimonials", "Testimonials"], ["settings", "Site settings"], ["admins", "Admins"]];
+  const TABS = [["dashboard", "Dashboard"], ["jobs", "Jobs"], ["enquiries", "Enquiries"], ["gallery", "Gallery"], ["awards", "Awards & certificates"], ["sponsors", "Sponsors"], ["live", "Live classes"], ["courses", "Courses"], ["books", "Books"], ["reviews", "Reviews"], ["testimonials", "Testimonials"], ["settings", "Site settings"], ["admins", "Admins"]];
   function shell(tab) {
     const content = el("main", { class: "main", id: "content" });
     const nav = el("nav", { "aria-label": "Admin" }, TABS.map(([k, t]) => el("button", { type: "button", "aria-current": String(k === tab), text: t, onclick: () => shell(k) })));
@@ -117,7 +117,7 @@
       el("aside", { class: "side" }, el("img", { src: "../assets/logo-full.png", alt: "Hadiboo" }), nav,
         el("div", { class: "who" }, session.user.email, el("br"), el("button", { class: "btn btn--outline-light btn--sm", type: "button", text: "Sign out", onclick: () => signOut() }))),
       content));
-    ({ dashboard, jobs, enquiries, gallery, awards, sponsors, courses, books, reviews, testimonials, settings, admins })[tab](content);
+    ({ dashboard, jobs, enquiries, gallery, awards, sponsors, live, courses, books, reviews, testimonials, settings, admins })[tab](content);
   }
   const fail = (box, error) => { box.append(el("p", { class: "msg err", text: "Something went wrong: " + (error && error.message || "unknown error") })); };
   const count = async (table, f) => { let q = sb.from(table).select("*", { count: "exact", head: true }); if (f) q = f(q); const { count: c } = await q; return c ?? 0; };
@@ -428,6 +428,37 @@
         el("div", { class: "meta", text: [c.provider, c.category, c.cost, fmt(c.created_at), c.published ? "" : "HIDDEN"].filter(Boolean).join(" · ") }), el("div", { class: "meta", text: c.hide_link ? "Link hidden from visitors" + (c.private_url ? ": " + c.private_url : " (none added yet)") : c.url }), c.description ? el("p", { text: c.description }) : null),
         el("div", { class: "acts" }, el("button", { class: "btn btn--ghost btn--sm", type: "button", text: c.published ? "Hide" : "Show", onclick: async () => { await sb.from("hadiboo_courses").update({ published: !c.published }).eq("id", c.id); list(); } }),
           el("button", { class: "btn btn--danger btn--sm", type: "button", text: "Remove", onclick: async () => { if (confirm("Remove this course?")) { await sb.from("hadiboo_courses").delete().eq("id", c.id); list(); } } })))));
+    }
+    list();
+  }
+
+  /* ---------- live classes ---------- */
+  async function live(box) {
+    box.append(el("h1", { text: "Live classes" }));
+    box.append(el("div", { class: "panel" }, el("h2", { text: "How it works" }),
+      el("p", { text: "Create a class, press \"Start teaching\", and allow your camera and microphone. Learners open the Live class page on the website (or your link) and join with their name. You must be signed in here to teach. Classes work best for up to 8 people at once." })));
+    const msg = el("div", { class: "msg", role: "status" });
+    const f = {}; const fld = (k, label, o = {}) => { f[k] = el(o.tag === "textarea" ? "textarea" : "input", { class: "field", id: "l" + k, maxlength: String(o.max || 140), ...(o.tag === "textarea" ? { rows: "2" } : {}), ...(o.a || {}) }); return [el("label", { for: "l" + k, text: label }), f[k]]; };
+    const link = (code) => new URL("../live.html?room=" + encodeURIComponent(code), location.href).href;
+    const form = el("form", { class: "panel", novalidate: true, onsubmit: async (e) => {
+      e.preventDefault(); if (f.title.value.trim().length < 2) return say(msg, "Class title is required.", "err");
+      const row = { title: f.title.value.trim(), description: f.description.value.trim() || null, starts_at: f.when.value ? new Date(f.when.value).toISOString() : null, listed: f.listed.checked };
+      const { error } = await sb.from("hadiboo_live_sessions").insert(row);
+      if (error) return say(msg, error.message, "err"); form.reset(); f.listed.checked = true; say(msg, "Class created.", "ok"); list();
+    } }, el("h2", { text: "New class" }), ...fld("title", "Class title *"), ...fld("description", "Short description", { tag: "textarea", max: 500 }), ...fld("when", "Date and time (optional)", { a: { type: "datetime-local" } }),
+      el("label", { class: "chk", for: "llisted" }, (f.listed = el("input", { type: "checkbox", id: "llisted", checked: true })), "Show this class on the public Live class page (untick to share the link privately)"),
+      el("div", { class: "btn-row" }, el("button", { class: "btn btn--primary", type: "submit", text: "Create class" })), msg);
+    const holder = el("div", { class: "rows" }); box.append(form, el("div", { class: "panel" }, el("h2", { text: "Your classes" }), holder));
+    async function list() {
+      holder.replaceChildren(); const { data, error } = await sb.from("hadiboo_live_sessions").select("*").order("created_at", { ascending: false }).limit(100);
+      if (error) return fail(holder, error); if (!data.length) return holder.append(el("p", { text: "No classes yet." }));
+      data.forEach((c) => holder.append(el("div", { class: "row-item" }, el("div", {}, el("h3", { text: c.title }),
+        el("div", { class: "meta", text: [c.status.toUpperCase(), c.starts_at ? fmt(c.starts_at) : "", c.listed ? "Public" : "Private link"].filter(Boolean).join(" · ") }), el("div", { class: "meta", text: link(c.code) }), c.description ? el("p", { text: c.description }) : null),
+        el("div", { class: "acts" },
+          el("a", { class: "btn btn--primary btn--sm", href: link(c.code), target: "_blank", rel: "noopener", text: "Start teaching" }),
+          el("button", { class: "btn btn--ghost btn--sm", type: "button", text: "Copy link", onclick: async (ev) => { try { await navigator.clipboard.writeText(link(c.code)); ev.target.textContent = "Copied"; } catch (_) { prompt("Copy this link", link(c.code)); } } }),
+          c.status === "ended" ? el("button", { class: "btn btn--ghost btn--sm", type: "button", text: "Re-open", onclick: async () => { await sb.from("hadiboo_live_sessions").update({ status: "scheduled" }).eq("id", c.id); list(); } }) : el("button", { class: "btn btn--ghost btn--sm", type: "button", text: "Mark ended", onclick: async () => { await sb.from("hadiboo_live_sessions").update({ status: "ended" }).eq("id", c.id); list(); } }),
+          el("button", { class: "btn btn--danger btn--sm", type: "button", text: "Delete", onclick: async () => { if (confirm("Delete this class?")) { await sb.from("hadiboo_live_sessions").delete().eq("id", c.id); list(); } } })))));
     }
     list();
   }
