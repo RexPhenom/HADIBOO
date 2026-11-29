@@ -251,10 +251,12 @@
   function toggleHand() { myMeta = { ...myMeta, hand: !myMeta.hand }; setBtn("b-hand", myMeta.hand); pushMeta(); }
 
   /* ---------- chat + voice notes ---------- */
+  const blobUrls = [];
+  function wipeChat() { blobUrls.forEach((u) => { try { URL.revokeObjectURL(u); } catch (_) {} }); blobUrls.length = 0; const l = $("lv-log"); if (l) l.replaceChildren(); }
   function addLog(m) {
     const log = $("lv-log"), row = mk("div", "lv-msg" + (m.sys ? " sys" : "") + (m.mine ? " mine" : ""));
     if (!m.sys) row.append(mk("div", "who", m.name || "Guest"));
-    if (m.audioUrl) { const a = mk("audio"); a.controls = true; a.preload = "metadata"; a.src = m.audioUrl; row.append(a, mk("div", "dur", "🎙️ voice note · " + (m.dur || 0) + "s")); } else row.append(mk("div", "txt", m.text));
+    if (m.audioUrl) { blobUrls.push(m.audioUrl); const a = mk("audio"); a.controls = true; a.preload = "metadata"; a.src = m.audioUrl; row.append(a, mk("div", "dur", "🎙️ voice note · " + (m.dur || 0) + "s")); } else row.append(mk("div", "txt", m.text));
     log.append(row); log.scrollTop = log.scrollHeight;
     if (!m.mine && !m.sys && $("lv-chat").dataset.open !== "1") $("b-chat").classList.add("ping");
   }
@@ -291,6 +293,7 @@
   function leave(text) {
     if (left) return; left = true;
     try { wl && wl.release(); } catch (_) {}
+    wipeChat(); if (rec) { try { rec.stop(); } catch (_) {} }
     [mic, cam].forEach((t) => t && t.stop()); if (screen) screen.getTracks().forEach((t) => t.stop());
     [...peers.keys()].forEach(dropPeer); if (tp) tp.close();
     document.body.classList.remove("lv-on"); $("lv-room").hidden = true;
@@ -304,7 +307,7 @@
     $("b-closechat").addEventListener("click", () => { $("lv-chat").dataset.open = "0"; });
     $("b-leave").addEventListener("click", () => leave("You left the class."));
     $("b-mute").addEventListener("click", () => { tp.send("host", { from: me.id, act: "muteall" }); addLog({ sys: true, text: "You muted everyone." }); });
-    $("b-end").addEventListener("click", () => { if (!confirm("End the class for everyone?")) return; tp.send("host", { from: me.id, act: "end" }); if (sb) sb.from("hadiboo_live_sessions").update({ status: "ended" }).eq("code", room).then(() => {}); leave("Class ended. Well done!"); });
+    $("b-end").addEventListener("click", () => { if (!confirm("End the class for everyone?")) return; tp.send("host", { from: me.id, act: "end" }); if (sb) sb.from("hadiboo_live_sessions").delete().eq("code", room).then(() => {}); leave("Class ended. Well done!"); });
     $("b-vn").addEventListener("click", voiceNote);
     $("lv-send").addEventListener("submit", (e) => { e.preventDefault(); const v = $("lv-text").value.trim().slice(0, 500); if (!v) return; tp.send("chat", { from: me.id, name: me.name, kind: "text", text: v }); addLog({ mine: true, name: "You", text: v }); $("lv-text").value = ""; });
     window.addEventListener("pagehide", () => { if (!left) { try { tp && tp.close(); } catch (_) {} } });

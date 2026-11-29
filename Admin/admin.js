@@ -436,7 +436,7 @@
   async function live(box) {
     box.append(el("h1", { text: "Live classes" }));
     box.append(el("div", { class: "panel" }, el("h2", { text: "How it works" }),
-      el("p", { text: "Create a class, press \"Start teaching\", and allow your camera and microphone. Learners open the Live class page on the website (or your link) and join with their name. You must be signed in here to teach. Classes work best for up to 8 people at once." })));
+      el("p", { text: "Create a class, press \"Start teaching\", and allow your camera and microphone. Learners open the Live class page on the website (or your link) and join with their name. You must be signed in here to teach. Classes work best for up to 30 people at once. Nothing from a class is stored: chat and voice notes vanish when the class ends, and finished classes are removed automatically every midnight." })));
     const msg = el("div", { class: "msg", role: "status" });
     const f = {}; const fld = (k, label, o = {}) => { f[k] = el(o.tag === "textarea" ? "textarea" : "input", { class: "field", id: "l" + k, maxlength: String(o.max || 140), ...(o.tag === "textarea" ? { rows: "2" } : {}), ...(o.a || {}) }); return [el("label", { for: "l" + k, text: label }), f[k]]; };
     const link = (code) => new URL("../live.html?room=" + encodeURIComponent(code), location.href).href;
@@ -457,7 +457,7 @@
         el("div", { class: "acts" },
           el("a", { class: "btn btn--primary btn--sm", href: link(c.code), target: "_blank", rel: "noopener", text: "Start teaching" }),
           el("button", { class: "btn btn--ghost btn--sm", type: "button", text: "Copy link", onclick: async (ev) => { try { await navigator.clipboard.writeText(link(c.code)); ev.target.textContent = "Copied"; } catch (_) { prompt("Copy this link", link(c.code)); } } }),
-          c.status === "ended" ? el("button", { class: "btn btn--ghost btn--sm", type: "button", text: "Re-open", onclick: async () => { await sb.from("hadiboo_live_sessions").update({ status: "scheduled" }).eq("id", c.id); list(); } }) : el("button", { class: "btn btn--ghost btn--sm", type: "button", text: "Mark ended", onclick: async () => { await sb.from("hadiboo_live_sessions").update({ status: "ended" }).eq("id", c.id); list(); } }),
+          c.status === "ended" ? el("button", { class: "btn btn--ghost btn--sm", type: "button", text: "Re-open", onclick: async () => { await sb.from("hadiboo_live_sessions").update({ status: "scheduled" }).eq("id", c.id); list(); } }) : el("button", { class: "btn btn--ghost btn--sm", type: "button", text: "End and remove", onclick: async () => { await sb.from("hadiboo_live_sessions").delete().eq("id", c.id); list(); } }),
           el("button", { class: "btn btn--danger btn--sm", type: "button", text: "Delete", onclick: async () => { if (confirm("Delete this class?")) { await sb.from("hadiboo_live_sessions").delete().eq("id", c.id); list(); } } })))));
     }
     list();
