@@ -602,3 +602,23 @@ body.lv-on .site-footer, body.lv-on .wa, body.lv-on .fbanner { display: none !im
 
 /* speed: skip drawing and animating sections that are far off screen */
 .section, .site-footer { content-visibility: auto; contain-intrinsic-size: auto 520px; }
+
+.tag--price { font-size: .95rem; font-weight: 800; background: #e9b44c; color: #2a0a0e; letter-spacing: .02em; }
+.tag--price.tag--new { background: var(--sage); color: #fff; }
+#code-box { scroll-margin-top: 90px; }
+
+/* ---------- menu: bold pills in the Book-a-consult style, letters ripple ---------- */
+.nav-links { gap: .55rem; }
+.nav-links > li > a:not(.btn), .nav-links > li.has-sub > button { background: var(--maroon-700); color: var(--cream-50); box-shadow: var(--shadow-1); border: 0; border-radius: var(--radius-pill); padding: .6rem 1.05rem; font-weight: 800; font-size: var(--fs-sm); min-height: 0; line-height: 1.2; white-space: nowrap; transition: transform .2s, background .2s, box-shadow .2s; }
+.nav-links > li > a:not(.btn):hover, .nav-links > li.has-sub > button:hover { background: var(--maroon-900); color: var(--cream-50); box-shadow: var(--shadow-2); transform: translateY(-2px); }
+.nav-links > li > a:not(.btn)::after { display: none; }
+.nav-links > li > a[aria-current="page"], .nav-links > li.has-sub.active > button { color: #fff; outline: 2px solid #e9b44c; outline-offset: 2px; }
+.nav-links .wv, .brand-name .wv { display: inline-block; }
+.sub a { font-weight: 800; }
+.nav-links a.btn { white-space: nowrap; }
+@media (max-width: 1240px) and (min-width: 761px) { .nav-links { gap: .35rem; } .nav-links > li > a:not(.btn), .nav-links > li.has-sub > button { padding: .5rem .75rem; font-size: .8rem; } .nav-links a.btn { padding: .75rem 1rem; font-size: .85rem; } .brand .brand-name { display: none; } }
+@media (max-width: 760px) { .nav-links > li > a:not(.btn), .nav-links > li.has-sub > button { display: block; width: 100%; text-align: left; border-bottom: 0; margin: .3rem 0; padding: .85rem 1.1rem; font-size: var(--fs-md); } .nav-links > li.has-sub > button { display: flex; justify-content: space-between; } }
+.nav-links > li.has-sub > button { gap: 0; } .has-sub > button::after { margin-left: .4rem; }
+body.menu-open .fbanner, body.menu-open .wa { display: none !important; }
+@media (max-width: 760px) { .nav-links.open { max-height: calc(100vh - 76px); max-height: calc(100dvh - 76px); overflow-y: auto; } }
+.nav-links .lbl { display: inline-block; white-space: nowrap; }

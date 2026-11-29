@@ -2,15 +2,14 @@
 (window.HADIBOO_READY || Promise.resolve()).then(function () {
   const C = window.HADIBOO;
   const page = document.body.dataset.page || "";
-  const main = [
-    ["index.html", "Home", "home"], ["about.html", "About", "about"], ["services.html", "Services", "services"],
-    ["career.html", "Career", "career"], ["jobs.html", "Jobs", "jobs"], ["contact.html", "Contact", "contact"],
+  const top = [
+    ["index.html", "Home", "home"], ["books.html", "E-book", "books"], ["live.html", "Hadiboo Live", "live"],
+    ["courses.html", "Courses", "courses"], ["jobs.html", "Jobs", "jobs"],
   ];
-  const more = [["courses.html", "Courses", "courses"], ["live.html", "Live class", "live"], ["books.html", "Books", "books"], ["gallery.html", "Gallery", "gallery"], ["recognition.html", "Awards & Partners", "recognition"], ["reviews.html", "Reviews", "reviews"]];
+  const more = [["about.html", "About", "about"], ["services.html", "Services", "services"], ["career.html", "Career", "career"], ["contact.html", "Contact", "contact"], ["gallery.html", "Gallery", "gallery"], ["recognition.html", "Awards & Partners", "recognition"], ["reviews.html", "Reviews", "reviews"]];
   const li = ([h, t, k]) => `<li><a href="${h}"${k === page ? ' aria-current="page"' : ""}>${t.replace("&", "&amp;")}</a></li>`;
   const moreActive = more.some((m) => m[2] === page);
-  const nav = main.map(li).join("");
-  const navAll = [...main.slice(0, 5), ...more, main[5]].map(li).join("");
+  const navAll = [...top, ...more].map(li).join("");
 
   document.body.insertAdjacentHTML("afterbegin", `
   <a class="skip" href="#main">Skip to content</a>
@@ -19,10 +18,9 @@
       <a class="brand" href="index.html" aria-label="Hadiboo home">
         <img src="assets/logo-mark.png" alt="" width="60" height="46"><span class="brand-name">HADIBOO</span>
       </a>
-      <ul class="nav-links" id="menu">${main.slice(0, 5).map(li).join("")}
-        <li class="has-sub${moreActive ? " active" : ""}"><button type="button" aria-expanded="false" aria-haspopup="true">More</button><ul class="sub">${more.map(li).join("")}</ul></li>
-        ${li(main[5])}
+      <ul class="nav-links" id="menu">${top.map(li).join("")}
         <li><a class="btn btn--primary" href="contact.html#book">Book a consult</a></li>
+        <li class="has-sub${moreActive ? " active" : ""}"><button type="button" aria-expanded="false" aria-haspopup="true">More</button><ul class="sub">${more.map(li).join("")}</ul></li>
       </ul>
       <div class="nav-right" id="nav-right"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
     </div>
@@ -41,8 +39,8 @@
         <div><h4>Work with us</h4><ul>
           <li><a href="career.html">Career development</a></li>
           <li><a href="courses.html">Courses</a></li>
-          <li><a href="live.html">Live class</a></li>
-          <li><a href="books.html">Books</a></li>
+          <li><a href="live.html">Hadiboo Live</a></li>
+          <li><a href="books.html">E-book</a></li>
           <li><a href="services.html#s5">Public health support</a></li>
           <li><a href="services.html#s4">Training &amp; speaking</a></li>
           <li><a href="recognition.html#sponsors">Become a sponsor</a></li>
@@ -63,7 +61,7 @@
   if (window.hbTheme) right.insertBefore(window.hbTheme.button(), right.firstChild);
 
   const btn = document.querySelector(".nav-toggle"), menu = document.getElementById("menu");
-  btn.addEventListener("click", () => { const o = menu.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
+  btn.addEventListener("click", () => { const o = menu.classList.toggle("open"); btn.setAttribute("aria-expanded", o); document.body.classList.toggle("menu-open", o); });
   const sub = document.querySelector(".has-sub"), subBtn = sub.querySelector("button");
   subBtn.addEventListener("click", (e) => { e.stopPropagation(); const o = sub.classList.toggle("open"); subBtn.setAttribute("aria-expanded", o); });
   document.addEventListener("click", (e) => { if (!sub.contains(e.target)) { sub.classList.remove("open"); subBtn.setAttribute("aria-expanded", "false"); } });
@@ -81,6 +79,14 @@
         try { sp.animate([{ transform: "translateY(0)" }, { transform: "translateY(-5px)" }, { transform: "translateY(0)" }, { transform: "translateY(0)" }], { duration: 2200, delay: n * 90, iterations: Infinity, easing: "ease-in-out" }); } catch (_) {}
       });
     }
+    // every menu word ripples letter by letter (Book a consult keeps its whole-button wave)
+    document.querySelectorAll(".nav-links > li > a:not(.btn), .nav-links > li > button").forEach((host2, k) => {
+      if (host2.dataset.wave) return; host2.dataset.wave = "1"; const label = host2.textContent; host2.setAttribute("aria-label", label); host2.textContent = ""; const lbl = document.createElement("span"); lbl.className = "lbl"; host2.appendChild(lbl);
+      [...label].forEach((ch, n) => {
+        const sp = document.createElement("span"); sp.className = "wv"; sp.setAttribute("aria-hidden", "true"); sp.textContent = ch === " " ? "\u00a0" : ch; lbl.appendChild(sp);
+        try { sp.animate([{ transform: "translateY(0)" }, { transform: "translateY(-4px)" }, { transform: "translateY(0)" }, { transform: "translateY(0)" }], { duration: 1900, delay: k * 140 + n * 70, iterations: Infinity, easing: "ease-in-out" }); } catch (_) {}
+      });
+    });
     const SEL = ".nav-links > li > a, .nav-links > li > button, .nav-toggle";
     const fx = [
       [{ transform: "translateY(0)" }, { transform: "translateY(-10px) scale(1.06)" }, { transform: "translateY(0)" }],
@@ -93,7 +99,7 @@
     ];
     // on phones the opened menu is a stacked list, so only the Menu button itself waves there
     const mob = matchMedia("(max-width: 760px)"), running = new Map();
-    const wave = () => [...document.querySelectorAll(SEL)].forEach((el, i) => {
+    const wave = () => [...document.querySelectorAll(".nav-links > li > a.btn, .nav-toggle")].forEach((el, i) => {
       const skip = mob.matches && el.tagName !== "BUTTON" || mob.matches && !el.classList.contains("nav-toggle");
       if (skip) { const a = running.get(el); if (a) { a.cancel(); running.delete(el); } return; }
       if (running.has(el)) return;
@@ -118,5 +124,5 @@
 
   // Floating WhatsApp chat
   const wa = document.createElement("script"); wa.src = "js/whatsapp.js"; document.body.appendChild(wa);
-  const fb = document.createElement("script"); fb.src = "js/banners.js?v=20261130"; document.body.appendChild(fb);
+  const fb = document.createElement("script"); fb.src = "js/banners.js?v=20261201"; document.body.appendChild(fb);
 });
