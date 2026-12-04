@@ -1,8 +1,8 @@
 {
-  "ranAt": "2026-12-04T07:55:40.109Z",
+  "ranAt": "2026-12-04T20:50:04.307Z",
   "sources": {
-    "jooble": "127 fetched",
+    "jooble": "111 fetched",
     "reliefweb": "SKIPPED: RELIEFWEB_APPNAME not set (optional)"
   },
-  "summary": "+33 added, -67 expired, 136 live"
+  "summary": "+9 added, -13 expired, 132 live"
 }
