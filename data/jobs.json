@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-18T05:21:58.882Z",
+  "updatedAt": "2026-12-18T12:43:59.458Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo--8548535646698823000",
+      "title": "CNA",
+      "organization": "GrapeTree Medical Staffing",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "Why Work with GrapeTree? We're more than just a staffing agency-we're a partner in your healthcare career. Whether you're picking up a single shift or committing to a longer assignment, you get access to the same perks,…",
+      "url": "https://jooble.org/jdp/-8548535646698822395",
+      "source": "Jooble",
+      "addedAt": "2026-12-18T12:43:59.458Z",
+      "expiresAt": "2026-12-24T12:43:59.458Z"
+    },
+    {
+      "id": "jo--7471268328455650000",
+      "title": "Licensed Practical Nurse Jobs - Up to $1,420/Week | Start ASAP",
+      "organization": "MAS Medical Staffing",
+      "location": "Greene County, IA",
+      "type": "",
+      "summary": "...in Freeport, ME for a 13-weeks travel contract position. Perks and Benefits: Super-fast benefits eligibility, with a range of health insurance plans to fit your needs and budget Vision, Dental & supplemental insuranc…",
+      "url": "https://jooble.org/jdp/-7471268328455650239",
+      "source": "Jooble",
+      "addedAt": "2026-12-18T12:43:59.458Z",
+      "expiresAt": "2026-12-24T12:43:59.458Z"
+    },
+    {
+      "id": "jo-8679963642672971000",
+      "title": "Financial Controller",
+      "organization": "Doyle Snow Removal Llc",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...office staff to follow them. Work with our operations and shop managers to plan repairs, purchases, and equipment spending. Coordinate with our CPA, lenders, payroll provider, and other financial partners. Who we’re…",
+      "url": "https://jooble.org/jdp/8679963642672970424",
+      "source": "Jooble",
+      "addedAt": "2026-12-18T12:43:59.458Z",
+      "expiresAt": "2026-12-24T12:43:59.458Z"
+    },
     {
       "id": "jo--1380160468258636500",
       "title": "Certified Nurse Aide (CNA) - Evenings",
@@ -1249,138 +1285,6 @@
       "source": "Jooble",
       "addedAt": "2026-12-13T04:25:07.716Z",
       "expiresAt": "2026-12-19T04:25:07.716Z"
-    },
-    {
-      "id": "jo--676832562299556000",
-      "title": "Safety Coordinator - Gypsum (Ft. Dodge) - Fort Dodge, Iowa, United States",
-      "organization": "Georgia-Pacific",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "Location(s): Fort Dodge, IowaCompany: Georgia-PacificCareer Field: Environmental Health & SafetyJob Number: 198860Apply: JobGeorgia-Pacific is seeking qualified professionals to consider for theirSite Safety Coordinator…",
-      "url": "https://jooble.org/jdp/-676832562299555945",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo--6236728786127148000",
-      "title": "Maintenance Coordinator",
-      "organization": "Nestle",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "Driven by integrity and united by the people-and-pet bond, we find strong purpose in the work we do and an even greater joy in those we get to work alongside. Together, we harness the expertise of our long-standing trad…",
-      "url": "https://jooble.org/jdp/-6236728786127147757",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo-3447565965410336000",
-      "title": "Project Officer",
-      "organization": "STV",
-      "location": "New York, NY",
-      "type": "",
-      "summary": "...Project Officer STV is seeking a Project Officer to join our Construction Management (CM) team in New York City. This position plays a critical role in supporting the permitting, regulatory compliance, and documentat…",
-      "url": "https://jooble.org/jdp/3447565965410335957",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo--7878409071177342000",
-      "title": "Technology & Innovation Policy Analyst",
-      "organization": "American Action Forum",
-      "location": "Washington DC",
-      "type": "",
-      "summary": "Technology & Innovation Policy Analyst The Technology & Innovation Policy Analyst will work with the Director of Technology & Innovation Policy and other American Action Forum (AAF) researchers on a variety of tasks. Th…",
-      "url": "https://jooble.org/jdp/-7878409071177341464",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo-1055336196352220500",
-      "title": "Policy Advisor",
-      "organization": "Treasury, Departmental Offices",
-      "location": "Washington DC",
-      "type": "",
-      "summary": "...Hiring Agency: Treasury, Departmental Offices Department: Department of the Treasury Location: Washington, District of Columbia Hiring Path: Fed Transition Number of Openings: 1 Security Clearance: Sensitive Compartm…",
-      "url": "https://jooble.org/jdp/1055336196352220539",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo-6168344274493524000",
-      "title": "Health Policy Analyst",
-      "organization": "Destinationone Consulting",
-      "location": "New York, NY",
-      "type": "",
-      "summary": "Job Information Destinationone Consulting specializes in recruitment across diverse sectors, including Healthcare, Health Tech, Government, Municipalities, Non-Profits, Legal, Public Accounting, Food and more. We are pr…",
-      "url": "https://jooble.org/jdp/6168344274493524024",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo--6070205952245548000",
-      "title": "Policy Analyst",
-      "organization": "Partnership HealthPlan of California",
-      "location": "Redding, CA",
-      "type": "",
-      "summary": "Policy Analyst The Policy Analyst will be responsible for drafting, editing, reviewing, auditing, tracking, monitoring and maintaining policies and procedures for Partnership HealthPlan of California. Alongside designat…",
-      "url": "https://jooble.org/jdp/-6070205952245547640",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo-5469438007630256000",
-      "title": "Paid Product Tester",
-      "organization": "Arroyo Media",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "Compensation: Varies per assignment. Up to $500 per week. Location: Remote (USA) Company: ProductReviewJobs Thank you for your interest in becoming a Paid Product Tester. This opportunity is for completing market resear…",
-      "url": "https://jooble.org/jdp/5469438007630255828",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo-7608920176722998000",
-      "title": "Business Development Representative",
-      "organization": "JobsTry",
-      "location": "Churdan, IA",
-      "type": "",
-      "summary": "Focus on top-of-funnel outbound prospecting, identifying decision-makers, and qualifying new B2B sales opportunities. Responsibilities include executing cold call and email sequences, conducting introductory discovery c…",
-      "url": "https://jooble.org/jdp/7608920176722998668",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo--8858216297326086000",
-      "title": "Licensed Practical Nurse - Full-Time Career Opportunity",
-      "organization": "MAS Medical Staffing",
-      "location": "Greene County, IA",
-      "type": "",
-      "summary": "...supported by the best team in the industry. Perks and Benefits: ~ Competitive pay up to $58/hour ~ Industry-leading benefits - health, dental, supplemental insurance, paid time off, and a 401(k) program with company…",
-      "url": "https://jooble.org/jdp/-8858216297326086197",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
-    },
-    {
-      "id": "jo-5456180061244510000",
-      "title": "Family Practice/Primary Care Nurse Practitioner",
-      "organization": "NorTek Medical Staffing",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "...addressing the medical, financial, and social factors that influence patient health. The practice offers a supportive clinical environment, a flexible schedule, competitive compensation, and opportunities for profess…",
-      "url": "https://jooble.org/jdp/5456180061244510597",
-      "source": "Jooble",
-      "addedAt": "2026-12-12T09:33:32.114Z",
-      "expiresAt": "2026-12-18T09:33:32.114Z"
     }
   ]
 }
