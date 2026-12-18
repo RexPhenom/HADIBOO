@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-18T12:43:59.458Z",
+  "updatedAt": "2026-12-18T21:58:28.915Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo--4997788289473378000",
+      "title": "Public Safety Officer",
+      "organization": "Wild Rose Entertainment",
+      "location": "Jefferson, IA",
+      "type": "",
+      "summary": "...Location: Jefferson Department: Security Position Title : Public Safety Officer Position Summary: The Public Safety Officer is responsible for providing superior guest service through the functions of this position t…",
+      "url": "https://jooble.org/jdp/-4997788289473378624",
+      "source": "Jooble",
+      "addedAt": "2026-12-18T21:58:28.915Z",
+      "expiresAt": "2026-12-24T21:58:28.915Z"
+    },
+    {
+      "id": "jo--4569043986583334000",
+      "title": "Certified Nursing Assistant (CNA) - PT/FT - Flex Schedule",
+      "organization": "Avanta Care",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "At Avanta Care, we prioritize the well-being of our employees. Our culture is built on the foundation of compassion, respect, and teamwork. We believe that when our employees feel valued and supported, they are better e…",
+      "url": "https://jooble.org/jdp/-4569043986583334104",
+      "source": "Jooble",
+      "addedAt": "2026-12-18T21:58:28.915Z",
+      "expiresAt": "2026-12-24T21:58:28.915Z"
+    },
+    {
+      "id": "jo-4714384583923503000",
+      "title": "Production Supervisor",
+      "organization": "Nestle",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...and oversee supervision of hourly employees in the pet food processing department. Manage timecards and attendance using KRONOS. Evaluate and manage personnel performance, including disciplinary actions. Coach integr…",
+      "url": "https://jooble.org/jdp/4714384583923503023",
+      "source": "Jooble",
+      "addedAt": "2026-12-18T21:58:28.915Z",
+      "expiresAt": "2026-12-24T21:58:28.915Z"
+    },
     {
       "id": "jo--8548535646698823000",
       "title": "CNA",
