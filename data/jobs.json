@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-19T12:05:05.060Z",
+  "updatedAt": "2026-12-19T17:04:05.747Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo--254347917193468580",
+      "title": "Food & Nutrition Aide",
+      "organization": "UnityPoint Health",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...cleaning and sanitizing dishes and equipment, stocking supplies, and maintaining a safe and sanitary work environment. Why UnityPoint Health? At UnityPoint Health, you matter. We’re proud to be recognized as a Top 15…",
+      "url": "https://jooble.org/jdp/-254347917193468591",
+      "source": "Jooble",
+      "addedAt": "2026-12-19T17:04:05.747Z",
+      "expiresAt": "2026-12-25T17:04:05.747Z"
+    },
+    {
+      "id": "jo-4496337450187459000",
+      "title": "Outside Sales Representative (Training Provided)",
+      "organization": "Platinum Supplemental Insurance",
+      "location": "Fort Dodge, IA",
+      "type": "Temporary",
+      "summary": "...Insurance helps individuals, families, and businesses protect their financial futures with products that bridge the gaps in traditional health coverage. When unexpected health issues hit, our policies pay cash direct…",
+      "url": "https://jooble.org/jdp/4496337450187459074",
+      "source": "Jooble",
+      "addedAt": "2026-12-19T17:04:05.747Z",
+      "expiresAt": "2026-12-25T17:04:05.747Z"
+    },
     {
       "id": "jo-2512658232396533000",
       "title": "Nurse Practitioner or Physician Assistant",
