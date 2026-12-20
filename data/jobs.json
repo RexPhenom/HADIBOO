@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-20T12:15:05.359Z",
+  "updatedAt": "2026-12-20T17:24:46.526Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo-2749499019969272300",
+      "title": "DENTAL HYGIENIST - I SMILE COORDINATOR",
+      "organization": "Webster County, IA",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...Location : Northwest Bank Building, 723 1st Ave S, Fort Dodge, IA Job Type: Full-time Job Number: 00384 Department: Public Health Opening Date: 09/03/2026 Closing Date: Continuous Job Description Webster County is lo…",
+      "url": "https://jooble.org/jdp/2749499019969272528",
+      "source": "Jooble",
+      "addedAt": "2026-12-20T17:24:46.526Z",
+      "expiresAt": "2026-12-26T17:24:46.526Z"
+    },
+    {
+      "id": "jo--5653890139873169000",
+      "title": "Certified Nurse Assistant - LTC",
+      "organization": "AHS Staffing",
+      "location": "Ogden, IA",
+      "type": "",
+      "summary": "Certified Nurse Assistant - LTC - TravelOgden, IowaEstimated Weekly Pay: $883.52Start Date: 11/09/2026 | Duration: 4 WeeksShift: 3 x 8hr EveningsJob Details AHS Staffing is seeking a qualified Travel - Certified Nurse A…",
+      "url": "https://jooble.org/jdp/-5653890139873169468",
+      "source": "Jooble",
+      "addedAt": "2026-12-20T17:24:46.526Z",
+      "expiresAt": "2026-12-26T17:24:46.526Z"
+    },
     {
       "id": "jo-5094842609604438000",
       "title": "Ocean & Lakes Policy Analyst 1 (NY HELPS), Buffalo - Vacancy ID #230833",
@@ -1405,66 +1429,6 @@
       "source": "Jooble",
       "addedAt": "2026-12-15T13:55:43.737Z",
       "expiresAt": "2026-12-21T13:55:43.737Z"
-    },
-    {
-      "id": "jo-74058268785374940",
-      "title": "AI/SI Policy Analyst SME",
-      "organization": "Spry Methods, Inc",
-      "location": "Arlington, VA",
-      "type": "",
-      "summary": "...fielding. Lead the drafting of policy, guidance and governance documents, and brief findings and recommendations to HQMC general officer and SES leadership. Review and approve team products, including information pap…",
-      "url": "https://jooble.org/jdp/74058268785374937",
-      "source": "Jooble",
-      "addedAt": "2026-12-14T14:03:45.685Z",
-      "expiresAt": "2026-12-20T14:03:45.685Z"
-    },
-    {
-      "id": "jo--8377830947777112000",
-      "title": "RN Homecare - $38/hr",
-      "organization": "Maxim Healthcare Service",
-      "location": "Ogden, IA",
-      "type": "",
-      "summary": "...Consistent patient assignments Ongoing training and professional development Dedicated local clinical and office support Employee discount... ...in the lives of our patients, caregivers, employees and communities for…",
-      "url": "https://jooble.org/jdp/-8377830947777112434",
-      "source": "Jooble",
-      "addedAt": "2026-12-14T14:03:45.685Z",
-      "expiresAt": "2026-12-20T14:03:45.685Z"
-    },
-    {
-      "id": "jo-896691842151504000",
-      "title": "Paid Product Tester",
-      "organization": "Arroyo Media",
-      "location": "Otho, IA",
-      "type": "",
-      "summary": "Compensation: Varies per assignment. Up to $500 per week. Location: Remote (USA) Company: ProductReviewJobs Thank you for your interest in becoming a Paid Product Tester. This opportunity is for completing market resear…",
-      "url": "https://jooble.org/jdp/896691842151503953",
-      "source": "Jooble",
-      "addedAt": "2026-12-14T14:03:45.685Z",
-      "expiresAt": "2026-12-20T14:03:45.685Z"
-    },
-    {
-      "id": "jo--2259672954274811000",
-      "title": "Truck Driver Company - 6mo EXP Required - OTR - Flatbed - $130k per year",
-      "organization": "Western Express",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "...Qualify and take home up to $2,000 more each month! ~ ENDLESS MILES – Trainers are always busy ! Earn on your miles and your trainees' miles! ~ Fast-Track Evaluation: Get approved to train in as little as 3 months !…",
-      "url": "https://jooble.org/jdp/-2259672954274810919",
-      "source": "Jooble",
-      "addedAt": "2026-12-14T14:03:45.685Z",
-      "expiresAt": "2026-12-20T14:03:45.685Z"
-    },
-    {
-      "id": "jo--7991296500414823000",
-      "title": "Mechanic Training Program - Production Operator",
-      "organization": "Silgan Containers",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "...Mechanic Trainee / Production Operator – Build a Career, Not Just a JobReady to turn your mechanical interest into a rewarding career? Start as a Production Operator and build the skills you need to advance into a Me…",
-      "url": "https://jooble.org/jdp/-7991296500414823056",
-      "source": "Jooble",
-      "addedAt": "2026-12-14T14:03:45.685Z",
-      "expiresAt": "2026-12-20T14:03:45.685Z"
     }
   ]
 }
