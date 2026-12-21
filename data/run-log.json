@@ -1,8 +1,8 @@
 {
-  "ranAt": "2026-12-20T21:36:11.888Z",
+  "ranAt": "2026-12-21T05:39:35.704Z",
   "sources": {
-    "jooble": "0 fetched; problems: HTTP 429 {\"errorCode\":5,\"statusCode\":429,\"message\":\"Daily request limit exceeded\",\"details\":\"\"} | HTTP 429 {\"errorCode\":5,\"statusCode\":429,\"message\":\"Daily request limit exceeded\",\"details\":\"\"} | HTTP 429 {\"errorCode\":5,\"statusCode\":429,\"message\":\"Daily request limit exceeded\",\"details\":\"\"} | HTTP 429 {\"errorCode\":5,\"statusCode\":429,\"message\":\"Daily request limit exceeded\",\"details\":\"\"}",
+    "jooble": "128 fetched",
     "reliefweb": "SKIPPED: RELIEFWEB_APPNAME not set (optional)"
   },
-  "summary": "+0 added, -0 expired, 119 live"
+  "summary": "+11 added, -0 expired, 130 live"
 }
