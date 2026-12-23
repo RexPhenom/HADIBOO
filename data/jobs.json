@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:47:19.941Z",
+  "updatedAt": "2026-12-23T22:55:46.355Z",
   "ttlDays": 6,
   "jobs": [
     {
@@ -1549,30 +1549,6 @@
       "source": "Jooble",
       "addedAt": "2026-12-18T05:21:58.882Z",
       "expiresAt": "2026-12-24T05:21:58.882Z"
-    },
-    {
-      "id": "jo-3981269573132521500",
-      "title": "CBP Officer - Up to $60K in Incentives",
-      "organization": "US Customs and Border Protection",
-      "location": "Ogden, IA",
-      "type": "",
-      "summary": "...positions where your education OR prior general or experience in public safety, security, military police or law enforcement may qualify... ...from an array of federal employment benefits that include health, dental…",
-      "url": "https://jooble.org/jdp/3981269573132521305",
-      "source": "Jooble",
-      "addedAt": "2026-12-17T22:04:16.473Z",
-      "expiresAt": "2026-12-23T22:04:16.473Z"
-    },
-    {
-      "id": "jo-4870100150659885000",
-      "title": "Production Supervisor",
-      "organization": "Stouffers",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "...and oversee supervision of hourly employees in the pet food processing department. Manage timecards and attendance using KRONOS. Evaluate and manage personnel performance, including disciplinary actions. Coach integr…",
-      "url": "https://jooble.org/jdp/4870100150659884742",
-      "source": "Jooble",
-      "addedAt": "2026-12-17T22:04:16.473Z",
-      "expiresAt": "2026-12-23T22:04:16.473Z"
     }
   ]
 }
