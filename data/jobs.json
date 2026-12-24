@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-24T13:52:19.067Z",
+  "updatedAt": "2026-12-24T22:53:31.181Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo--1868749160473368600",
+      "title": "Safety Coordinator - Gypsum (Ft. Dodge)",
+      "organization": "Koch Industries Inc.",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...ownership, and accountability to proactively identify hazards and implement the appropriate mitigating strategies.Establish Safety & Health (S&H) metrics, goals and benchmarks that drive excellence while aligning and…",
+      "url": "https://jooble.org/jdp/-1868749160473368666",
+      "source": "Jooble",
+      "addedAt": "2026-12-24T22:53:31.181Z",
+      "expiresAt": "2026-12-30T22:53:31.181Z"
+    },
+    {
+      "id": "jo-3912164263979014000",
+      "title": "Commercial Banking Representative II",
+      "organization": "First Interstate",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...to paid federal holidays.Child Care Assistance Program for eligible dependent(s).Exercise reimbursement program for employees.The health and happiness of the places we call home matter to us. Learn a little more abou…",
+      "url": "https://jooble.org/jdp/3912164263979014113",
+      "source": "Jooble",
+      "addedAt": "2026-12-24T22:53:31.181Z",
+      "expiresAt": "2026-12-30T22:53:31.181Z"
+    },
+    {
+      "id": "jo-7379534893402887000",
+      "title": "Outside Insurance Sales Representative",
+      "organization": "PLATINUM SUPPLEMENTAL INSURANCE",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "PLATINUM SUPPLEMENTAL INSURANCE seeks an Outside Sales Representative to sell supplemental health and accident products to individuals and families in rural communities. In this field-based role, you’ll prospect, schedu…",
+      "url": "https://jooble.org/jdp/7379534893402886903",
+      "source": "Jooble",
+      "addedAt": "2026-12-24T22:53:31.181Z",
+      "expiresAt": "2026-12-30T22:53:31.181Z"
+    },
+    {
+      "id": "jo--2779834600000812000",
+      "title": "Outside Insurance Sales Representative",
+      "organization": "PLATINUM SUPPLEMENTAL INSURANCE",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "Platinum Supplemental Insurance seeks a driven Outside Sales Rep to sell supplemental health and accident insurance to rural customers. In this field-based role, you’ll travel within your territory, prospect and cold ca…",
+      "url": "https://jooble.org/jdp/-2779834600000811918",
+      "source": "Jooble",
+      "addedAt": "2026-12-24T22:53:31.181Z",
+      "expiresAt": "2026-12-30T22:53:31.181Z"
+    },
+    {
+      "id": "jo--5979700574377659000",
+      "title": "Maintenance Coordinator (Fort Dodge, IA, US, 50501)",
+      "organization": "Nestlé",
+      "location": "Fort Dodge, IA",
+      "type": "Full-time",
+      "summary": "Driven by integrity and united by the people-and-pet bond, we find strong purpose in the work we do and an even greater joy in those we get to work alongside. Together, we harness the expertise of our long-standing trad…",
+      "url": "https://jooble.org/jdp/-5979700574377658940",
+      "source": "Jooble",
+      "addedAt": "2026-12-24T22:53:31.181Z",
+      "expiresAt": "2026-12-30T22:53:31.181Z"
+    },
     {
       "id": "jo-3073168295572014600",
       "title": "Hematology/Oncology Physician",
@@ -1477,42 +1537,6 @@
       "source": "Jooble",
       "addedAt": "2026-12-19T05:11:01.693Z",
       "expiresAt": "2026-12-25T05:11:01.693Z"
-    },
-    {
-      "id": "jo--4997788289473378000",
-      "title": "Public Safety Officer",
-      "organization": "Wild Rose Entertainment",
-      "location": "Jefferson, IA",
-      "type": "",
-      "summary": "...Location: Jefferson Department: Security Position Title : Public Safety Officer Position Summary: The Public Safety Officer is responsible for providing superior guest service through the functions of this position t…",
-      "url": "https://jooble.org/jdp/-4997788289473378624",
-      "source": "Jooble",
-      "addedAt": "2026-12-18T21:58:28.915Z",
-      "expiresAt": "2026-12-24T21:58:28.915Z"
-    },
-    {
-      "id": "jo--4569043986583334000",
-      "title": "Certified Nursing Assistant (CNA) - PT/FT - Flex Schedule",
-      "organization": "Avanta Care",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "At Avanta Care, we prioritize the well-being of our employees. Our culture is built on the foundation of compassion, respect, and teamwork. We believe that when our employees feel valued and supported, they are better e…",
-      "url": "https://jooble.org/jdp/-4569043986583334104",
-      "source": "Jooble",
-      "addedAt": "2026-12-18T21:58:28.915Z",
-      "expiresAt": "2026-12-24T21:58:28.915Z"
-    },
-    {
-      "id": "jo-4714384583923503000",
-      "title": "Production Supervisor",
-      "organization": "Nestle",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "...and oversee supervision of hourly employees in the pet food processing department. Manage timecards and attendance using KRONOS. Evaluate and manage personnel performance, including disciplinary actions. Coach integr…",
-      "url": "https://jooble.org/jdp/4714384583923503023",
-      "source": "Jooble",
-      "addedAt": "2026-12-18T21:58:28.915Z",
-      "expiresAt": "2026-12-24T21:58:28.915Z"
     }
   ]
 }
