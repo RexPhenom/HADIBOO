@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-25T13:45:30.122Z",
+  "updatedAt": "2026-12-25T22:54:09.415Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo--3883475932584562000",
+      "title": "PUBLIC HEALTH NURSE/REGISTERED NURSE",
+      "organization": "Webster County, IA",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "... Public Health Nurse/Registered NurseWebster County is looking for a Public Health Nurse/Registered Nurse! The Public Health Nurse/Registered Nurse (RN) is responsible for coordinating, implementing, and monitoring h…",
+      "url": "https://jooble.org/jdp/-3883475932584562030",
+      "source": "Jooble",
+      "addedAt": "2026-12-25T22:54:09.415Z",
+      "expiresAt": "2026-12-31T22:54:09.415Z"
+    },
+    {
+      "id": "jo-6179361097645791000",
+      "title": "Outside Insurance Sales Representative",
+      "organization": "PLATINUM SUPPLEMENTAL INSURANCE",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "PLATINUM SUPPLEMENTAL INSURANCE seeks an Outside Sales Representative to sell supplemental health and accident products to individuals and families in rural communities. In this field-based role, you’ll prospect, schedu…",
+      "url": "https://jooble.org/jdp/6179361097645791254",
+      "source": "Jooble",
+      "addedAt": "2026-12-25T22:54:09.415Z",
+      "expiresAt": "2026-12-31T22:54:09.415Z"
+    },
     {
       "id": "jo--1882364779079922000",
       "title": "Burn Program Coordinator-RN",
@@ -1657,30 +1681,6 @@
       "source": "Jooble",
       "addedAt": "2026-12-20T04:58:52.475Z",
       "expiresAt": "2026-12-26T04:58:52.475Z"
-    },
-    {
-      "id": "jo--254347917193468580",
-      "title": "Food & Nutrition Aide",
-      "organization": "UnityPoint Health",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "...cleaning and sanitizing dishes and equipment, stocking supplies, and maintaining a safe and sanitary work environment. Why UnityPoint Health? At UnityPoint Health, you matter. We’re proud to be recognized as a Top 15…",
-      "url": "https://jooble.org/jdp/-254347917193468591",
-      "source": "Jooble",
-      "addedAt": "2026-12-19T17:04:05.747Z",
-      "expiresAt": "2026-12-25T17:04:05.747Z"
-    },
-    {
-      "id": "jo-4496337450187459000",
-      "title": "Outside Sales Representative (Training Provided)",
-      "organization": "Platinum Supplemental Insurance",
-      "location": "Fort Dodge, IA",
-      "type": "Temporary",
-      "summary": "...Insurance helps individuals, families, and businesses protect their financial futures with products that bridge the gaps in traditional health coverage. When unexpected health issues hit, our policies pay cash direct…",
-      "url": "https://jooble.org/jdp/4496337450187459074",
-      "source": "Jooble",
-      "addedAt": "2026-12-19T17:04:05.747Z",
-      "expiresAt": "2026-12-25T17:04:05.747Z"
     }
   ]
 }
