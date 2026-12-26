@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-26T05:52:12.946Z",
+  "updatedAt": "2026-12-26T13:01:13.291Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo--3907080620696008700",
+      "title": "Hospice Registered Nurse (RN) - Home Care (Full-time)",
+      "organization": "US Navy",
+      "location": "Ogden, IA",
+      "type": "",
+      "summary": "...advanced practice roles, nursing administration, education, research, and staff positions; access to leadership courses and Navy funded graduate education for qualified Officers. Entry through programs such as NROTC…",
+      "url": "https://jooble.org/jdp/-3907080620696008627",
+      "source": "Jooble",
+      "addedAt": "2026-12-26T13:01:13.291Z",
+      "expiresAt": "2027-01-01T13:01:13.291Z"
+    },
     {
       "id": "jo-1962471658387568400",
       "title": "Safety Coordinator - Gypsum (Ft. Dodge) - Fort Dodge, Iowa, United States",
@@ -1765,42 +1777,6 @@
       "source": "Jooble",
       "addedAt": "2026-12-20T17:24:46.526Z",
       "expiresAt": "2026-12-26T17:24:46.526Z"
-    },
-    {
-      "id": "jo-5094842609604438000",
-      "title": "Ocean & Lakes Policy Analyst 1 (NY HELPS), Buffalo - Vacancy ID #230833",
-      "organization": "State of New York, USA",
-      "location": "Albany, NY",
-      "type": "",
-      "summary": "...the annual salary is the hiring rate (beginning of the Salary Range) of the position. Promotion salaries are calculated by the NYS Office of the State Comptroller in accordance with NYS Civil Service Law, OSC Payroll…",
-      "url": "https://jooble.org/jdp/5094842609604438497",
-      "source": "Jooble",
-      "addedAt": "2026-12-20T12:15:05.359Z",
-      "expiresAt": "2026-12-26T12:15:05.359Z"
-    },
-    {
-      "id": "jo--3292624611151277600",
-      "title": "Registered Nurse - Earn Up to $1,660/Week | Apply Today",
-      "organization": "MAS Medical Staffing",
-      "location": "Greene County, IA",
-      "type": "",
-      "summary": "...in Freeport, ME for a 13-weeks travel contract position. Perks and Benefits: Super-fast benefits eligibility, with a range of health insurance plans to fit your needs and budget Vision, Dental & supplemental insuranc…",
-      "url": "https://jooble.org/jdp/-3292624611151277794",
-      "source": "Jooble",
-      "addedAt": "2026-12-20T12:15:05.359Z",
-      "expiresAt": "2026-12-26T12:15:05.359Z"
-    },
-    {
-      "id": "jo-4906869666490552000",
-      "title": "Registered Nurse (RN) - Your Next Healthcare Career Starts Here",
-      "organization": "MAS Medical Staffing",
-      "location": "Greene County, IA",
-      "type": "",
-      "summary": "...Maine to be considered for this role. Perks and Benefits: ~ Competitive pay up to $68/hour ~ Industry-leading benefits, including health, dental & supplemental insurance, paid time off, and a 401(k) program with comp…",
-      "url": "https://jooble.org/jdp/4906869666490551902",
-      "source": "Jooble",
-      "addedAt": "2026-12-20T12:15:05.359Z",
-      "expiresAt": "2026-12-26T12:15:05.359Z"
     }
   ]
 }
