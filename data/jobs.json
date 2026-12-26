@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-26T13:01:13.291Z",
+  "updatedAt": "2026-12-26T21:49:22.848Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo-7295253798951052000",
+      "title": "Public Safety Officer",
+      "organization": "Wild Rose Entertainment",
+      "location": "Jefferson, IA",
+      "type": "",
+      "summary": "...Location: Jefferson Department: Security Position Title : Public Safety Officer Position Summary: The Public Safety Officer is responsible for providing superior guest service through the functions of this position t…",
+      "url": "https://jooble.org/jdp/7295253798951052085",
+      "source": "Jooble",
+      "addedAt": "2026-12-26T21:49:22.848Z",
+      "expiresAt": "2027-01-01T21:49:22.848Z"
+    },
+    {
+      "id": "jo--9109780891488115000",
+      "title": "RN - Med / Surg",
+      "organization": "UnityPoint Health",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...every single day. Your next great nursing adventure could start right here. Come be part of our Acute Care family! Why UnityPoint Health? At UnityPoint Health, you matter. We’re proud to be recognized as a Top 150 Pl…",
+      "url": "https://jooble.org/jdp/-9109780891488114618",
+      "source": "Jooble",
+      "addedAt": "2026-12-26T21:49:22.848Z",
+      "expiresAt": "2027-01-01T21:49:22.848Z"
+    },
+    {
+      "id": "jo--8209782230087586000",
+      "title": "PRN Registered Nurse (RN) - Fort Dodge, IA",
+      "organization": "Village Caregiving - Des Moines, IA",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...Nurse to join their home care team. The RN will visit clients' homes in and around Fort Dodge, IA to document medical history, conduct health assessments, and develop personalized care plans for caregivers. The nurse…",
+      "url": "https://jooble.org/jdp/-8209782230087585785",
+      "source": "Jooble",
+      "addedAt": "2026-12-26T21:49:22.848Z",
+      "expiresAt": "2027-01-01T21:49:22.848Z"
+    },
     {
       "id": "jo--3907080620696008700",
       "title": "Hospice Registered Nurse (RN) - Home Care (Full-time)",
@@ -1753,30 +1789,6 @@
       "source": "Jooble",
       "addedAt": "2026-12-21T05:39:35.704Z",
       "expiresAt": "2026-12-27T05:39:35.704Z"
-    },
-    {
-      "id": "jo-2749499019969272300",
-      "title": "DENTAL HYGIENIST - I SMILE COORDINATOR",
-      "organization": "Webster County, IA",
-      "location": "Fort Dodge, IA",
-      "type": "",
-      "summary": "...Location : Northwest Bank Building, 723 1st Ave S, Fort Dodge, IA Job Type: Full-time Job Number: 00384 Department: Public Health Opening Date: 09/03/2026 Closing Date: Continuous Job Description Webster County is lo…",
-      "url": "https://jooble.org/jdp/2749499019969272528",
-      "source": "Jooble",
-      "addedAt": "2026-12-20T17:24:46.526Z",
-      "expiresAt": "2026-12-26T17:24:46.526Z"
-    },
-    {
-      "id": "jo--5653890139873169000",
-      "title": "Certified Nurse Assistant - LTC",
-      "organization": "AHS Staffing",
-      "location": "Ogden, IA",
-      "type": "",
-      "summary": "Certified Nurse Assistant - LTC - TravelOgden, IowaEstimated Weekly Pay: $883.52Start Date: 11/09/2026 | Duration: 4 WeeksShift: 3 x 8hr EveningsJob Details AHS Staffing is seeking a qualified Travel - Certified Nurse A…",
-      "url": "https://jooble.org/jdp/-5653890139873169468",
-      "source": "Jooble",
-      "addedAt": "2026-12-20T17:24:46.526Z",
-      "expiresAt": "2026-12-26T17:24:46.526Z"
     }
   ]
 }
