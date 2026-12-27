@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-27T05:43:52.036Z",
+  "updatedAt": "2026-12-27T13:15:27.384Z",
   "ttlDays": 6,
   "jobs": [
+    {
+      "id": "jo--2345112769130670600",
+      "title": "Policy Researcher",
+      "organization": "Virtual Vocations Inc",
+      "location": "United States",
+      "type": "",
+      "summary": "Supporting the law and policy team, the full-time salaried Policy Researcher will research legislative developments, translate findings into accessible materials for policymakers, and prepare memos and briefs in a remot…",
+      "url": "https://jooble.org/jdp/-2345112769130670472",
+      "source": "Jooble",
+      "addedAt": "2026-12-27T13:15:27.384Z",
+      "expiresAt": "2027-01-02T13:15:27.384Z"
+    },
+    {
+      "id": "jo-4175933511984734000",
+      "title": "Burn Program Coordinator-RN",
+      "organization": "Mercy",
+      "location": "Saint Louis, MO",
+      "type": "",
+      "summary": "Find your calling at Mercy! The Program Coordinator provides leadership, coordination, and oversight for a specialty clinical program. This role ensures high-quality patient care, regulatory compliance, and program grow…",
+      "url": "https://jooble.org/jdp/4175933511984734253",
+      "source": "Jooble",
+      "addedAt": "2026-12-27T13:15:27.384Z",
+      "expiresAt": "2027-01-02T13:15:27.384Z"
+    },
+    {
+      "id": "jo--7288569043069090000",
+      "title": "Therapy - Physical Therapist Assistant (PTA)",
+      "organization": "All Medical Personnel",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...infection control, and compliance standards in accordance with state, federal, and facility guidelines Required Qualifications Graduate of an accredited Physical Therapist Assistant program Active state PTA license (…",
+      "url": "https://jooble.org/jdp/-7288569043069090212",
+      "source": "Jooble",
+      "addedAt": "2026-12-27T13:15:27.384Z",
+      "expiresAt": "2027-01-02T13:15:27.384Z"
+    },
+    {
+      "id": "jo--8583910811471917000",
+      "title": "Medical Scribe",
+      "organization": "ScribeAmerica",
+      "location": "Fort Dodge, IA",
+      "type": "",
+      "summary": "...flexible work options (Full or Part time) and invest in your development with unique resources like our industry-leading training program... ...Full-time and part-time roles available Opportunities for career growth…",
+      "url": "https://jooble.org/jdp/-8583910811471916633",
+      "source": "Jooble",
+      "addedAt": "2026-12-27T13:15:27.384Z",
+      "expiresAt": "2027-01-02T13:15:27.384Z"
+    },
     {
       "id": "jo-2427289568504983000",
       "title": "State Policy Analyst",
